@@ -1,0 +1,47 @@
+body{
+  background-color: grey;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.container{
+  margin: 0;
+  text-align: center;
+  margin-top: 100px;
+}
+.counter{
+  font-size: 50px;
+  display:block;
+  margin: 20px 0;
+
+}
+.btn{
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.card{
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+.button{
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: brown;
+
+}
+.button:hover{ opacity: 0.8;
+  background-color: bisque;
+
+}
+.App{
+  justify-content: center;
+  display: flex;
+text-align: center;
+min-height: 100vh;
+}
